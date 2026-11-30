@@ -46,13 +46,7 @@ Kami memulainya dari meja kasir, lalu berkembang mengikuti kebutuhan pengguna. P
 - 🏬 [**Brish Supermarket**](https://brish.id/brish-supermarket): banyak lajur kasir, multi-satuan, harga grosir, impor produk dari Excel, dan otorisasi supervisor dengan PIN.
 - 🏘️ [**Desa Go Digital**](https://brish.id/desa-go-digital): keuangan desa (APBDes, BKU, SPP, laporan realisasi), surat keterangan warga, aset desa, serta absensi dan penghasilan perangkat desa.
 
-## 🔗 Terhubung Otomatis
 
-```text
-Penjualan : Kasir ──────► Inventaris ──► Akuntansi
-Penggajian: Absensi ────► Payroll ─────► Akuntansi
-Pembelian : Inventaris ─► Akuntansi
-```
 
 ## 🏢 Siapa yang Kami Layani
 
