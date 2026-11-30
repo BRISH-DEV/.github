@@ -2,11 +2,11 @@
 
 # PT. Brish Teknologi Indonesia
 
-**BRISH — Business Resource & Integrated System Hub**
+**Mitra Pengembangan Solusi Digital**
 
-*Satu Sistem untuk Seluruh Bisnis.*
+*Website, aplikasi, dan sistem sesuai kebutuhan Anda.*
 
-[Website](https://brish.id) · [Coba Gratis](https://brish.id/daftar) · [Demo](https://brish.id/demo) · [Panduan](https://brish.id/panduan) · [Kontak](https://brish.id/kontak)
+[Website](https://brish.id) · [Konsultasi via WhatsApp](https://wa.me/6285121660710) · [Email](mailto:official@brish.id)
 
 </div>
 
@@ -14,67 +14,60 @@
 
 ## 👋 Tentang Kami
 
-**Brish** adalah platform aplikasi bisnis dari **Banda Aceh** untuk usaha, perusahaan, dan instansi di Indonesia. Penjualan, stok, absensi, gaji, pembukuan, hingga proyek tim dikelola dalam satu akun dengan data yang saling terhubung.
+**PT. Brish Teknologi Indonesia** adalah penyedia layanan teknologi yang berbasis di **Banda Aceh**. Kami melayani pembuatan dan pengembangan website, aplikasi, serta sistem informasi untuk bisnis, instansi, sekolah, dan organisasi.
 
-## 📖 Cerita Kami
+Selain mengerjakan solusi sesuai kebutuhan klien, kami juga mengembangkan produk digital sendiri.
 
-Brish berawal dari satu pertanyaan: mengapa sistem yang rapi seolah hanya dibuat untuk perusahaan besar, sementara banyak usaha kecil, sekolah, dan kantor masih mengandalkan buku catatan, kalkulator, dan berkas Excel yang terpisah-pisah?
+## 🛠️ Layanan Kami
 
-Kami memulainya dari meja kasir, lalu berkembang mengikuti kebutuhan pengguna. Prinsipnya sederhana: **catat sekali, dipakai di semua modul.**
-
-## 💎 Nilai yang Kami Pegang
-
-| Nilai | Artinya |
+| Layanan | Cakupan |
 |---|---|
-| **Cepat dipakai** | Aplikasi harus mudah digunakan tanpa pelatihan yang panjang. |
-| **Harga jujur** | Bayar modul yang dipakai, tanpa biaya tersembunyi. |
-| **Dekat dengan pengguna** | Dukungan WhatsApp dari tim yang memahami pekerjaan pengguna. |
-
-## 🧩 Modul
-
-| Modul | Fungsi utama |
-|---|---|
-| 🛒 [**Kasir**](https://brish.id/modul/kasir) | Tunai, QRIS, transfer, kasbon, varian produk, shift, dan multi cabang |
-| 📦 [**Inventaris**](https://brish.id/modul/inventaris) | Stok minimum, pembelian, pemasok, utang, stok opname, dan transfer gudang |
-| 📊 [**Akuntansi**](https://brish.id/modul/akuntansi) | Kas & bank, jurnal otomatis, buku besar, laba rugi, neraca, dan arus kas |
-| 🕘 [**Absensi**](https://brish.id/modul/absensi) | Absen dari HP dengan lokasi, jadwal shift, cuti, lembur, dan rekap bulanan |
-| 💰 [**Payroll**](https://brish.id/modul/payroll) | Gaji, tunjangan, potongan, kasbon, slip digital, dan jurnal gaji otomatis |
-| 📋 [**Proyek**](https://brish.id/modul/proyek) | Papan Kanban, progres otomatis, penanggung jawab, prioritas, dan tenggat |
-
-## 🎯 Paket Khusus
-
-- 🏬 [**Brish Supermarket**](https://brish.id/brish-supermarket): banyak lajur kasir, multi-satuan, harga grosir, impor produk dari Excel, dan otorisasi supervisor dengan PIN.
-- 🏘️ [**Desa Go Digital**](https://brish.id/desa-go-digital): keuangan desa (APBDes, BKU, SPP, laporan realisasi), surat keterangan warga, aset desa, serta absensi dan penghasilan perangkat desa.
-
-
+| 🌐 **Pengembangan Website** | Profil perusahaan, instansi, sekolah, portal berita, toko online, dan landing page |
+| 📱 **Pengembangan Aplikasi Mobile** | Aplikasi untuk pelanggan maupun kebutuhan internal |
+| 💻 **Aplikasi Web & Desktop** | Aplikasi yang disesuaikan dengan alur kerja Anda |
+| 🗂️ **Sistem Informasi** | Sistem administrasi, kepegawaian, akademik, layanan publik, dan operasional |
+| 🎨 **Desain UI/UX** | Perancangan tampilan dan pengalaman pengguna |
+| 🔗 **Integrasi Sistem & API** | Menghubungkan aplikasi dengan sistem atau layanan lain |
+| ⚙️ **Server & Deployment** | Domain, hosting, konfigurasi server, dan peluncuran aplikasi |
+| 🔧 **Pemeliharaan & Dukungan** | Perbaikan, pembaruan, dan pengembangan lanjutan |
 
 ## 🏢 Siapa yang Kami Layani
 
-- **Toko & UMKM:** kafe, restoran, toko, bengkel, dan laundry
-- **Perusahaan:** kantor, gudang, distributor, dan pabrik
-- **Sekolah & kampus:** pengelolaan guru, staf, siswa, dan aset
-- **Instansi & organisasi:** dinas, kantor desa, yayasan, dan komunitas
+- **Bisnis:** UMKM hingga perusahaan
+- **Pemerintahan:** dinas, instansi, dan pemerintah desa
+- **Pendidikan:** sekolah, kampus, dan lembaga pelatihan
+- **Organisasi:** yayasan, komunitas, dan lembaga lainnya
 
-## ✨ Keunggulan
+## 🔄 Cara Kami Bekerja
 
-- 💻 Tersedia untuk **Web, Android, dan Windows**
-- 🏪 Mendukung **banyak cabang dan lokasi**
-- 🔐 **Akses per peran** dengan verifikasi dua langkah
-- 📤 **Ekspor ke Excel** dan unduh cadangan data
+1. **Konsultasi:** memahami kebutuhan dan tujuan Anda
+2. **Perencanaan:** menyusun ruang lingkup, jadwal, dan biaya
+3. **Desain:** merancang tampilan dan alur penggunaan
+4. **Pengembangan:** membangun solusi secara bertahap
+5. **Pengujian:** memeriksa fungsi bersama Anda
+6. **Peluncuran & Dukungan:** memasang sistem dan menindaklanjuti kebutuhan setelahnya
 
-## 🚀 Mulai Menggunakan Brish
+## 🚀 Produk Kami
 
-1. [Daftar akun](https://brish.id/daftar)
-2. Pilih modul yang dibutuhkan
-3. Ajak tim Anda mulai bekerja
+**[Brish: Business Resource & Integrated System Hub](https://brish.id)**<br>
+Platform terintegrasi dengan modul kasir, inventaris, akuntansi, absensi, payroll, dan proyek.
 
-Tersedia uji coba **gratis 14 hari tanpa kartu kredit**. Lihat paket di halaman [Harga](https://brish.id/harga).
+- 🏬 [**Brish Supermarket**](https://brish.id/brish-supermarket): solusi kasir untuk supermarket
+- 🏘️ [**Desa Go Digital**](https://brish.id/desa-go-digital): solusi administrasi untuk pemerintah desa
 
-## 📬 Hubungi Kami
+## 💎 Komitmen Kami
+
+- **Mudah digunakan:** solusi yang dirancang dengan memperhatikan penggunanya
+- **Transparan:** ruang lingkup dan biaya yang jelas
+- **Dekat dengan klien:** komunikasi yang terbuka selama bekerja sama
+
+## 📬 Mari Berdiskusi
+
+Punya ide atau kebutuhan digital? Ceritakan kepada kami.
 
 - 🌐 **Website:** [brish.id](https://brish.id)
 - ✉️ **Email:** [official@brish.id](mailto:official@brish.id)
-- 💬 **WhatsApp:** [+62 851-2166-0710](https://wa.me/6285121660710) (setiap hari, 08.00–21.00 WIB)
+- 💬 **WhatsApp:** [+62 851-2166-0710](https://wa.me/6285121660710)
 - 📍 **Alamat:** Lamglumpang, Kec. Ulee Kareng, Kota Banda Aceh, Aceh 23127
 - 📸 **Instagram:** [@brish_app](https://instagram.com/brish_app)
 - 👍 **Facebook:** [Brish](https://facebook.com/profile.php?id=61595444997379)
@@ -83,6 +76,6 @@ Tersedia uji coba **gratis 14 hari tanpa kartu kredit**. Lihat paket di halaman 
 
 <div align="center">
 
-**BRISH** · Dibuat di Banda Aceh untuk usaha dan instansi Indonesia 🇮🇩
+**PT. Brish Teknologi Indonesia** · Dari Banda Aceh untuk Indonesia 🇮🇩
 
 </div>
